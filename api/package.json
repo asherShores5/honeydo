@@ -9,7 +9,7 @@
     "@aws-sdk/client-dynamodb": "^3.1166.0",
     "@aws-sdk/client-ssm": "^3.1166.0",
     "@aws-sdk/lib-dynamodb": "^3.1166.0",
-    "web-push": "^3.6.7"
+    "web-push": "^4.0.0"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.145", "@types/node": "^26.6.6", "@types/web-push": "^3.6.4",
